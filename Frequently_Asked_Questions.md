@@ -1,6 +1,4 @@
-**Q:**
-Is this repository (https://github.com/maven-nar/nar-maven-plugin) the official
-home of the NAR plugin?
+#### Q: Is this repository (https://github.com/maven-nar/nar-maven-plugin) the official home of the NAR plugin?
 
 **A:**
 Yes. [@duns](https://github.com/duns), the original author, [donated the
@@ -9,8 +7,7 @@ plugin](http://mail-archives.apache.org/mod_mbox/maven-users/201210.mbox/%3C67C2
 approval](http://mail-archives.apache.org/mod_mbox/maven-users/201210.mbox/%3C4DFF8AA4-A2DC-440B-9A59-0D94C18E73D4@tesla.io%3E))
 to the community, since he no longer has time to maintain it.
 
-**Q:**
-Is the NAR project being actively maintained?
+#### Q: Is the NAR project being actively maintained?
 
 **A:**
 Yes, it is now. It was rather dormant for the past few years, but now has at
@@ -19,8 +16,7 @@ least two active maintainers ([@ctrueden](https://github.com/ctrueden) and
 others](https://github.com/maven-nar?tab=members) participating in the
 development as well.
 
-**Q:**
-Why was the plugin renamed to `nar-maven-plugin`?
+#### Q: Why was the plugin renamed to `nar-maven-plugin`?
 
 **A:**
 To comply with the permitted usages of the Maven trademark. [According to the
@@ -35,14 +31,12 @@ for adoption as an official Maven plugin, but that never happened. So the
 `artifactId` has been changed to `nar-maven-plugin`. (The `groupId` will need
 to change as well, but that is still pending.)
 
-**Q:**
-Where is the official forum/list?
+#### Q: Where is the official forum/list?
 
 **A:**
 The [maven-nar Google group](https://groups.google.com/group/maven-nar).
 
-**Q:**
-Where is the official issue tracker?
+#### Q: Where is the official issue tracker?
 
 **A:**
 [GitHub Issues](https://github.com/maven-nar/nar-maven-plugin/issues). There
@@ -52,16 +46,14 @@ but it has apparently been deleted, so we unfortunately cannot migrate those
 issues to GitHub. If you had filed an issue there which is still relevant to
 the latest `master` branch, please file a new GitHub issue for it. Thanks!
 
-**Q:**
-When do you expect the 3.0.0 release? Will it be deployed to Central?
+#### Q: When do you expect the 3.0.0 release? Will it be deployed to Central?
 
 **A:**
 Yes, we plan to deploy to Central, there is already a [release candidate](http://search.maven.org/#artifactdetails|com.github.maven-nar|nar-maven-plugin|3.0.0-rc1|maven-plugin),
 but we have no set timeline for a release.If it is something you need urgently, please write to the list about it. All of the current NAR maintainers have day jobs, and so have limited time to spend on
 NAR. So this project is largely driven by A) submitted pull requests; B) the needs of the maintainers; and C) community complaints. ;-)
 
-**Q:**
-Is there a public Maven repository with release builds?
+#### Q: Is there a public Maven repository with release builds?
 
 **A:**
 Although we have not yet deployed a stable 3.0.0 release to Central, there is a release candidate:
@@ -75,8 +67,7 @@ Although we have not yet deployed a stable 3.0.0 release to Central, there is a 
 The corresponding source is [tagged on
 GitHub](https://github.com/maven-nar/nar-maven-plugin/commits/nar-maven-plugin-3.0.0-rc1/).
 
-**Q:**
-Where can I find a working example of how to configure the NAR plugin?
+#### Q: Where can I find a working example of how to configure the NAR plugin?
 
 **A:**
 Several open source projects make use of the NAR plugin:
@@ -98,8 +89,7 @@ Several open source projects make use of the NAR plugin:
 
 We would gladly welcome any other working examples of the NAR plugin in use!
 
-**Q:**
-How can I test the latest SNAPSHOTs?
+#### Q: How can I test the latest SNAPSHOTs?
 
 **A:**
 To use the latest code on the master branch and/or topic branches: clone the
@@ -120,8 +110,7 @@ Note that this approach is recommended only for testing, not for production
 code, because anyone else building your code will then also need to build
 `nar-maven-plugin` beforehand as well.
 
-**Q:**
-How can I test a specific integration test?
+#### Q: How can I test a specific integration test?
 
 **A:**
 ```mvn -Prun-its -Dinvoker.test=<directory-name>``` where _<directory-name>_ is something like ```it0003-jni```.
