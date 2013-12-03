@@ -56,35 +56,24 @@ the latest `master` branch, please file a new GitHub issue for it. Thanks!
 When do you expect the 3.0.0 release? Will it be deployed to Central?
 
 **A:**
-Yes, we plan to deploy to Central, but we have no set timeline for a release.
-If it is something you need urgently, please write to the list about it. All of
-the current NAR maintainers have day jobs, and so have limited time to spend on
-NAR. So this project is largely driven by A) submitted pull requests; B) the
-needs of the maintainers; and C) community complaints. ;-)
+Yes, we plan to deploy to Central, there is already a [release candidate](http://search.maven.org/#artifactdetails|com.github.maven-nar|nar-maven-plugin|3.0.0-rc1|maven-plugin),
+but we have no set timeline for a release.If it is something you need urgently, please write to the list about it. All of the current NAR maintainers have day jobs, and so have limited time to spend on
+NAR. So this project is largely driven by A) submitted pull requests; B) the needs of the maintainers; and C) community complaints. ;-)
 
 **Q:**
 Is there a public Maven repository with release builds?
 
 **A:**
-Although we have not yet deployed a stable 3.0.0 release to Central, the
-[SciJava project](https://scijava.org/) publishes *UNOFFICIAL* releases to its
-Maven repository:
-
-    <pluginRepository>
-        <id>imagej.thirdparty</id>
-        <url>http://maven.imagej.net/content/repositories/thirdparty</url>
-    </pluginRepository>
-
-As of this writing, the newest such release is:
+Although we have not yet deployed a stable 3.0.0 release to Central, there is a release candidate:
 
     <plugin>
-        <groupId>org.apache.maven.plugins</groupId>
+        <groupId>com.github.maven-nar</groupId>
         <artifactId>nar-maven-plugin</artifactId>
-        <version>3.0.0-scijava-2</version>
+        <version>3.0.0-rc1</version>
     </plugin>
 
 The corresponding source is [tagged on
-GitHub](https://github.com/scijava/nar-maven-plugin/tree/nar-maven-plugin-3.0.0-scijava-2).
+GitHub](https://github.com/maven-nar/nar-maven-plugin/commits/nar-maven-plugin-3.0.0-rc1/).
 
 **Q:**
 Where can I find a working example of how to configure the NAR plugin?
