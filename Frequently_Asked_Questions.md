@@ -119,3 +119,9 @@ It will resolve the plugin from your local cache.
 Note that this approach is recommended only for testing, not for production
 code, because anyone else building your code will then also need to build
 `nar-maven-plugin` beforehand as well.
+
+**Q:**
+How can I test a specific integration test?
+
+**A:**
+```mvn -Prun-its -Dinvoker.test=<directory-name>``` where _<directory-name>_ is something like ```it0003-jni```.
