@@ -113,4 +113,17 @@ code, because anyone else building your code will then also need to build
 #### Q: How can I test a specific integration test?
 
 **A:**
-```mvn -Prun-its -Dinvoker.test=<directory-name>``` where _<directory-name>_ is something like ```it0003-jni```.
+Call ```mvn -Prun-its -Dinvoker.test=<directory-name>``` where _<directory-name>_ is something like ```it0003-jni```.
+
+#### Q: How can I debug integration tests with, say, Eclipse?
+
+**A:**
+First, run the integration test as specified above. Then, create a new file called ```invoker.properties``` in ```target/it/<it-name>/``` that contains this line:
+
+```ini
+invoker.mavenOpts = -agentlib:jdwp=transport=dt_socket,server=y,suspend=y,address=localhost:8000
+```
+
+Now, run the integration test again. The JVM launched to run the test should suspend and wait for your next steps.
+
+The next steps being to fire up Eclipse (or whatever IDE with debugging capabilities you want to use), to create a new Debug Configuration for Remote Debugging attaching to port ```8000``` and being associated with the ```nar-maven-plugin``` project you imported previously with ```Import>Import Existing Maven Project``` (you did, didn't you?), possibly to add breakpoints and finally to click the ```Debug``` button of said debug configuration.
