@@ -54,16 +54,16 @@ It was [released to Sonatype's OSS repository](https://oss.sonatype.org/index.ht
 #### Q: Is there a public Maven repository with release builds?
 
 **A:**
-Although we have not yet deployed a stable 3.0.0 release to Central, there is a release candidate:
+Yes, stable releases are now available on Central!
 
     <plugin>
         <groupId>com.github.maven-nar</groupId>
         <artifactId>nar-maven-plugin</artifactId>
-        <version>3.0.0-rc-2</version>
+        <version>3.0.0</version>
     </plugin>
 
-The corresponding source is [tagged on
-GitHub](https://github.com/maven-nar/nar-maven-plugin/commits/nar-maven-plugin-3.0.0-rc-2/).
+The source for 3.0.0 is [tagged on
+GitHub](https://github.com/maven-nar/nar-maven-plugin/commits/nar-maven-plugin-3.0.0/).
 
 #### Q: Where can I find a working example of how to configure the NAR plugin?
 
