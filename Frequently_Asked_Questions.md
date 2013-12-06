@@ -124,4 +124,9 @@ invoker.mavenOpts = -agentlib:jdwp=transport=dt_socket,server=y,suspend=y,addres
 
 Now, run the integration test again. The JVM launched to run the test should suspend and wait for your next steps.
 
-The next steps being to fire up Eclipse (or whatever IDE with debugging capabilities you want to use), to create a new Debug Configuration for Remote Debugging attaching to port ```8000``` and being associated with the ```nar-maven-plugin``` project you imported previously with ```Import>Import Existing Maven Project``` (you did, didn't you?), possibly to add breakpoints and finally to click the ```Debug``` button of said debug configuration.
+The next steps are:
+
+    * Fire up Eclipse (or whatever IDE with debugging capabilities you want to use).
+    * Create a new Debug Configuration for Remote Debugging, attached to port ```8000``` and associated with the ```nar-maven-plugin``` project, which you imported previously with ```File>Import>Existing Maven Project``` (you did, didn't you?).
+    * Add any desired breakpoints.
+    * Finally, click the ```Debug``` button of said debug configuration.
