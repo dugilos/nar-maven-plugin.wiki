@@ -126,7 +126,7 @@ Now, run the integration test again. The JVM launched to run the test should sus
 
 The next steps are:
 
-    * Fire up Eclipse (or whatever IDE with debugging capabilities you want to use).
-    * Create a new Debug Configuration for Remote Debugging, attached to port ```8000``` and associated with the ```nar-maven-plugin``` project, which you imported previously with ```File>Import>Existing Maven Project``` (you did, didn't you?).
-    * Add any desired breakpoints.
-    * Finally, click the ```Debug``` button of said debug configuration.
+1. Fire up Eclipse (or whatever IDE with debugging capabilities you want to use).
+2. Create a new Debug Configuration for Remote Debugging, attached to port ```8000``` and associated with the ```nar-maven-plugin``` project, which you imported previously with ```File>Import>Existing Maven Project``` (you did, didn't you?).
+3. Add any desired breakpoints.
+4. Finally, click the ```Debug``` button of said debug configuration.
