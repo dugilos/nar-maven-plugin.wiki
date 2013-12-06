@@ -49,9 +49,7 @@ the latest `master` branch, please file a new GitHub issue for it. Thanks!
 #### Q: When do you expect the 3.0.0 release? Will it be deployed to Central?
 
 **A:**
-Yes, we plan to deploy to Central, there is already a [release candidate](http://search.maven.org/#artifactdetails|com.github.maven-nar|nar-maven-plugin|3.0.0-rc-2|maven-plugin),
-but we have no set timeline for a release.If it is something you need urgently, please write to the list about it. All of the current NAR maintainers have day jobs, and so have limited time to spend on
-NAR. So this project is largely driven by A) submitted pull requests; B) the needs of the maintainers; and C) community complaints. ;-)
+It was [released to Sonatype's OSS repository](https://oss.sonatype.org/index.html#nexus-search;gav~com.github.maven-nar~nar-maven-plugin~3.0.0~~) on December 6th, 2013. Maven Central mirrors this repository, [including the nar-maven-plugin](http://search.maven.org/#search|ga|1|g%3A%22com.github.maven-nar%22%20AND%20a%3A%22nar-maven-plugin%22).
 
 #### Q: Is there a public Maven repository with release builds?
 
