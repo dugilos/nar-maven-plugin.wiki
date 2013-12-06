@@ -111,7 +111,7 @@ code, because anyone else building your code will then also need to build
 #### Q: How can I test a specific integration test?
 
 **A:**
-Call ```mvn -Prun-its -Dinvoker.test=<directory-name>``` where _<directory-name>_ is something like ```it0003-jni```.
+Call ```mvn -Prun-its -Dinvoker.test=<directory-name>``` where ```<directory-name>``` is something like ```it0003-jni```.
 
 #### Q: How can I debug integration tests with, say, Eclipse?
 
