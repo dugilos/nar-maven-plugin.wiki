@@ -16,6 +16,11 @@ least two active maintainers ([@ctrueden](https://github.com/ctrueden) and
 others](https://github.com/maven-nar?tab=members) participating in the
 development as well.
 
+#### Q: Is the NAR project being actively developed?
+
+**A:**
+NAR is a volunteer project; no one is paid to work on it full time. So development is driven by community contributions. This means you! If there is a bug or feature you want addressed, we encourage you to [file a pull request](https://help.github.com/articles/using-pull-requests) with your patch. The maintainers are very happy to help you, if you take the first step.
+
 #### Q: Why was the plugin renamed to `nar-maven-plugin`?
 
 **A:**
