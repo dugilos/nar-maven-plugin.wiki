@@ -51,10 +51,10 @@ but it has apparently been deleted, so we unfortunately cannot migrate those
 issues to GitHub. If you had filed an issue there which is still relevant to
 the latest `master` branch, please file a new GitHub issue for it. Thanks!
 
-#### Q: When do you expect the 3.0.0 release? Will it be deployed to Central?
+#### Q: Where are the official releases? Are they deployed to Central?
 
 **A:**
-It was [released to Sonatype's OSS repository](https://oss.sonatype.org/index.html#nexus-search;gav~com.github.maven-nar~nar-maven-plugin~3.0.0~~) on December 6th, 2013. Maven Central mirrors this repository, [including the nar-maven-plugin](http://search.maven.org/#search|ga|1|g%3A%22com.github.maven-nar%22%20AND%20a%3A%22nar-maven-plugin%22).
+Yes, releases are [deployed to Sonatype's OSS repository](https://oss.sonatype.org/index.html#nexus-search;gav~com.github.maven-nar~nar-maven-plugin~~~). Version 3.0.0 was released on December 6th, 2013. Version 3.1.0 was released on June 7th, 2014. Maven Central mirrors the Sonatype OSS repository, [including the nar-maven-plugin](http://search.maven.org/#search|ga|1|g%3A%22com.github.maven-nar%22%20AND%20a%3A%22nar-maven-plugin%22).
 
 #### Q: Is there a public Maven repository with release builds?
 
