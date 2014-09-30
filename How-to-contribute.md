@@ -73,3 +73,23 @@ git push origin +HEAD
 (The little "+" tells Git to go ahead overwriting the branch on the remote side, even if that would result in *losing* commits: this is okay, those commits are now obsolete because you rewrote them.)
 
 Further reading: http://git-scm.com/book/en/Git-Tools-Rewriting-History (this also includes documentation how to split one commit into two).
+
+# Advanced topic branch rewriting
+
+It is very common that some commit in a topic branch needs to be adjusted. For example, if a comment needed clarification, or if some added code's indentation made the code inconsistent with the rest. In that case, all you need is a little change *on top* of the original commit.
+
+To this end, `git commit` has a `--fixup` option. You would make the desired adjusting change, then commit it with `git commit --fixup <commit>` where `<commit>` references the commit to rewrite (the most intuitive way to reference a commit is to look at the output of `git log` and copy the long hexadecimal string above the commit message). This will make a special commit that the `--autosquash` option of `git rebase` will interpret correctly and reorder the commits appropriately.
+
+Example:
+
+Let's assume that the commits in the topic branch read like this, from newest to oldest:
+
+```
+01234567 Add Javadocs
+cafeca11 Add the --bling option
+b7ab7ab7 Fix incorrect author information
+```
+
+Let's assume further that the commit purporting to fix the author had a typo in the fixed author name, and that that was pointed out by that author in a pull request.
+
+To fix this, the developer would fix the author name in the source code and then commit it with `git commit --fixup b7ab7ab7` and then rewrite the topic branch with `git rebase --autosquash -i origin/master`. After force-pushing the branch to update the pull request, the author will be very happy indeed!
