@@ -8,7 +8,7 @@ If you are worried that this takes a lot of space: it does not. The way Git (and
 
 # Contributing small fixes (i.e. without leaving GitHub's website)
 
-If you want to contribute a very small patch, e.g. correcting a typo or clarifying an ambiguous comment, you do not need to leave the web browser. Just follow our [mini tutorial for contributing small fixes](Workflow:-small-fixes).
+If you want to contribute a very small patch, e.g. correcting a typo or clarifying an ambiguous comment, you do not need to leave the web browser. Just follow our [mini tutorial for contributing small fixes](https://github.com/maven-nar/nar-maven-plugin/wiki/Workflow:-small-fixes).
 
 However, if your changes require at least a test build, you should instead follow the instructions below.
 
