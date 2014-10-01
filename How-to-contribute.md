@@ -4,6 +4,8 @@ If you have not forked the repository yet, first of all [hit the "fork" button](
 
 That way, you get an identical copy of the public repository in your GitHub space. That copy is yours, you have all the permissions to do anything with it.
 
+If you are worried that this takes a lot of space: it does not. The way Git (and GitHub) organizes data, forks add only *minimal* overhead.
+
 # Getting the source code onto your computer
 
 Now it is time to clone it:
