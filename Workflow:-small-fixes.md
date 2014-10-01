@@ -2,7 +2,7 @@ Open Source is awesome because a community works together to improve the project
 
 # Initial fork
 
-If you do not have [forked](https://help.github.com/articles/fork-a-repo) the project yet, please [do so now](https://github.com/maven-nar/nar-maven-plugin/fork). What this does is simply to make a copy of the project in your GitHub user space, allowing you to edit.
+If you do not have [forked](https://help.github.com/articles/fork-a-repo) the project yet, please [do so now](https://github.com/maven-nar/nar-maven-plugin/fork). What this does is simply to make a copy of the project in your GitHub user space, allowing you to edit. Do not worry about disk space, the "copy" is not a true copy, but will share most data with the original repository.
 
 ![Fork the project](fork.png)
 
