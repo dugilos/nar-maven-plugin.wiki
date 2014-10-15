@@ -62,9 +62,16 @@ Now, the way we like to handle such improvements is to *rewrite* the topic branc
 git rebase -i origin/master
 ```
 
-(very sorry about the unintuitive command, it was called "edit-patch-series" first, but was then renamed to "interactive rebase" for consistency with the already existing "rebase" command). Essentially, this will open a text editor with an "edit script", i.e. a list of the commits you have on top of origin/master. They are all marked with the "pick" command.
+Essentially, this will open a text editor with an "edit script", i.e. a list of the commits you have on top of origin/master. They are all marked with the "pick" command. Example:
 
-If you replace one of them with "edit" before saving and quitting the editor, Git will apply the commits up until that marked commit and then let you do things on the command line, e.g. *amending* that commit. You would basically edit the files, make sure with "git diff" that the changes look correct, then call "git commit -a --amend" to *rewrite* the commit, then call "git show" to make sure that the result is correct.
+```
+pick 01234567 Add Javadocs
+pick cafeca11 Add the --bling option
+pick b7ab7ab7 Fix incorrect author information
+...
+```
+
+If you replace one of them with "edit" before saving and quitting the editor, Git will apply the commits up until, and including, that marked commit and then let you do things on the command line, e.g. *amending* that commit. The files in question then need to be edited, the changes verified with "git diff", and then the commit needs to be *rewritten* using `git commit -a --amend`. You should then call "git show" to make sure that the result is correct (if not, rinse and repeat).
 
 Once the commit is rewritten, you can continue by calling
 
