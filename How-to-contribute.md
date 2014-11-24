@@ -38,6 +38,8 @@ Please note that it is a best practice embraced by us to craft elegant, well-sep
 
 In short, make sure that commits are logical units of changes.
 
+When it comes to the commit message, it is good practice to avoid repeating what is easily deduced from the code changes. Instead, try to describe aspects of the solved problem, or the added feature, that the reader might not be aware of, or that do not come to mind easily when reading the code change. For example, you might want to describe why different ways to solve the issue are not complete, or to link to further information. Please use [e8851c83](https://github.com/maven-nar/nar-maven-plugin/commit/e8851c83) and [b82186847](https://github.com/maven-nar/nar-maven-plugin/commit/b82186847) for inspiration.
+
 # Testing your changes
 
 Once you made those changes, test them. If the changes are in the website part, you would call `mvn site` and then direct your browser to target/site/index.html. If the changes are in the plugin code, just call `mvn`. If you add or modify an integration test (which you should, to ensure that the functionality you add will remain intact in the future), you would call `mvn -Prun-its`.
