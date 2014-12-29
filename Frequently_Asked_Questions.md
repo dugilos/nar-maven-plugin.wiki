@@ -148,6 +148,11 @@ The next steps are:
 3. Add any desired breakpoints.
 4. Finally, click the ```Debug``` button of said debug configuration.
 
+#### Q: Why does the `nar-package` goal run before the (general) `jar` goal
+
+**A:**
+The `nar-package` goal generates the `nar.properties` file which needs to be included in the general `jar` artifact.
+
 #### Q: Why does the NAR plugin produce both a `jar` artifact and an attached `-noarch.nar` artifact. Could these two not be combined?
 
 **A:**
