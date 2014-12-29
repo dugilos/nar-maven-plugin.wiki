@@ -147,3 +147,45 @@ The next steps are:
 2. Create a new Debug Configuration for Remote Debugging, attached to port ```8000``` and associated with the ```nar-maven-plugin``` project, which you imported previously with ```File>Import>Existing Maven Project``` (you did, didn't you?).
 3. Add any desired breakpoints.
 4. Finally, click the ```Debug``` button of said debug configuration.
+
+#### Q: Why does the NAR plugin produce both a `jar` artifact and an attached `-noarch.nar` artifact. Could these two not be combined?
+
+**A:**
+The jar artifact contains only java classes and gets added to the classpath.
+It needs no further processing. The `-noarch.nar` artifact contains include
+files and needs to be unpacked to be useful for the native compilers. 
+It does not need to be added to the classpath. Combining the two artifacts
+would complicate matters.
+
+#### Q: I use the NAR plugin to create a JNI type library. How do I load this library from my code?
+
+**A:**
+The JNI library is strictly connected to the corresponding java code in the
+main artifact (jar file). Since the main artifact has a version number, we decided
+that the JNI library should have the same version number. If you add the subtag
+`<narSystemPackage>` to the `<library>` tag, the NAR plugin will generate a `NarSystem`
+class for you which will load the library. Assuming you specified `com.mycompany.mypackage`
+as `narSystemPackage`, then you need to add the following code to the class with the native
+methods:
+
+```java
+import com.mycompany.mypackage.NarSystem
+
+public class ... {
+
+	...
+
+	static {
+		NarSystem.loadLibrary();
+	}
+
+	...
+
+}
+```
+
+#### Q: How do I use the NAR plugin to create a JNI type library for multiple platforms (Windows, MacOSX and Linux)?
+
+**A:**
+First of all, you have to generate the platform-dependent attached artifacts from each platform, which will be called `.nar` files for convenience from here. Jenkins is highly recommended in this case. Secondly, [native-lib-loader](https://github.com/scijava/native-lib-loader) should be specified as a `<dependency>` in your `pom.xml` file. Additionally, you need to specify
+[<narSystemPackage>](http://maven-nar.github.io/configuration.html#narSystemPackage) which will be used to load the native libraries. In this case, NAR plugin going to use native-lib-loader instead of `System.load()` function. Because the `native-lib-loader` will be used to unpack and load the native libraries from the given `.nar` files. This requires the `.nar` files to be in the class path so that native-lib-loader can find the appropriate native library.
