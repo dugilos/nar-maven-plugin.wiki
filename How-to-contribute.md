@@ -1,5 +1,7 @@
 # Introduction
 
+The NAR project is completely driven by user contributions, from people like you!
+
 The NAR project uses GitHub's [Issue Tracker](https://guides.github.com/features/issues/) and [Pull Request](https://help.github.com/articles/using-pull-requests/) (PR) features for managing known issues and contributions in a community-driven way. In some cases, frequent contributors may earn direct commit rights to expedite their workflow.
 
 Open issues are classified into two types:
