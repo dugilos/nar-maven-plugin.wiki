@@ -23,6 +23,10 @@ NAR is a volunteer project; no one is paid to work on it full time. So developme
 
 The maintainers often write "patches welcome" in response to bug reports, a phrase which unfortunately has [grown to have negative connotations](http://www.xenoterracide.com/2010/05/dont-say-patches-welcome.html). But in the case of this project, we truly mean it! The reality is that none of the NAR maintainers have time to actively investigate bug reports or improve the codebase on our own. We do what we can to maintain the NAR project, but we are not experts on the codebase. It is no less time consuming for us to attempt bug-fixes than for any other member of the NAR community to do so. Which means that when we say "patches very welcome" we really do mean it. We need all the contributions we can get!
 
+#### Q: How do I contribute?
+
+See the [How to contribute](https://github.com/maven-nar/nar-maven-plugin/wiki/How-to-contribute) page!
+
 #### Q: Why was the plugin renamed to `nar-maven-plugin`?
 
 **A:**
