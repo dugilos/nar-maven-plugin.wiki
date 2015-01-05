@@ -1,4 +1,28 @@
-# Initial fork (required only once)
+# Introduction
+
+The NAR project uses GitHub's [Issue Tracker](https://guides.github.com/features/issues/) and [Pull Request](https://help.github.com/articles/using-pull-requests/) (PR) features for managing known issues and contributions in a community-driven way. In some cases, frequent contributors may earn direct commit rights to expedite their workflow.
+
+Open issues are classified into two types:
+* [Active issues](https://github.com/maven-nar/nar-maven-plugin/issues?q=is%3Aissue+is%3Aopen+-label%3Adormant) have an assignee and are being actively discussed and/or developed. They typically become PRs or topic branches as soon as possible.
+* [Dormant issues](https://github.com/maven-nar/nar-maven-plugin/issues?q=is%3Aissue+is%3Aopen+label%3Adormant) are known defects, feature requests, etc., but on which there is no active development or discussion.
+
+The NAR project closes issues only when they reach a final resolution (e.g.: fixed, wontfix or invalid).
+
+With this approach:
+* __Community members__ can:
+    * [Check open issues](https://github.com/maven-nar/nar-maven-plugin/issues) to avoid filing duplicates.
+    * [Look at dormant issues](https://github.com/maven-nar/nar-maven-plugin/labels/dormant) to browse potential contribution points.
+* __Project developers__ can:
+    * Track their current work as [active PRs](https://github.com/maven-nar/nar-maven-plugin/pulls?q=is%3Aopen+-label%3Adormant).
+    * Track and discuss possible future work as [dormant issues](https://github.com/maven-nar/nar-maven-plugin/labels/dormant).
+* __Project maintainers__ can:
+    * [Browse issues needing attention](https://github.com/maven-nar/nar-maven-plugin/issues?q=is%3Aopen+no%3Aassignee+-label%3Adormant) without clutter from old passive issues.
+
+# Workflow guide
+
+This section describes the mechanics of working with Git and GitHub.
+
+## Initial fork (required only once)
 
 If you have not forked the repository yet, first of all [hit the "fork" button](https://github.com/maven-nar/nar-maven-plugin/fork).
 
@@ -6,13 +30,13 @@ That way, you get an identical copy of the public repository in your GitHub spac
 
 If you are worried that this takes a lot of space: it does not. The way Git (and GitHub) organizes data, forks add only *minimal* overhead.
 
-# Contributing small fixes (i.e. without leaving GitHub's website)
+## Contributing small fixes (i.e. without leaving GitHub's website)
 
 If you want to contribute a very small patch, e.g. correcting a typo or clarifying an ambiguous comment, you do not need to leave the web browser. Just follow our [mini tutorial for contributing small fixes](https://github.com/maven-nar/nar-maven-plugin/wiki/Workflow:-small-fixes).
 
 However, if your changes require at least a test build, you should instead follow the instructions below.
 
-# Getting the source code onto your computer
+## Getting the source code onto your computer
 
 Now it is time to clone it:
 
@@ -22,7 +46,7 @@ git clone https://github.com/MY-HANDLE/nar-maven-plugin
 
 (This is *not* the correct URL; You have to substitute "MY-HANDLE" with your GitHub handle.) There are other ways if you already cloned our repository, but that would be outside the scope of this tutorial; please have a look at the [Working with remotes](http://www.git-scm.com/book/en/Git-Basics-Working-with-Remotes) chapter of the Git Book.
 
-# Starting a topic branch
+## Starting a topic branch
 
 After that, you would usually start a new topic branch:
 
@@ -32,7 +56,7 @@ git checkout -b xyz-improvement
 
 Then you would make your changes.
 
-# What makes a good commit?
+## What makes a good commit?
 
 Please note that it is a best practice embraced by us to craft elegant, well-separated commits. Each commit is kind of its own little story, so if you make a typo fix, that is its own commit. If you add documentation about a certain task, that is another commit (even if it adds a new file and at the same time modifies the index.apt so it references the new file). If you have multiple typo fixes, you could consider to put them into the same commit, depending on your taste.
 
@@ -40,11 +64,11 @@ In short, make sure that commits are logical units of changes.
 
 When it comes to the commit message, it is good practice to avoid repeating what is easily deduced from the code changes. Instead, try to describe aspects of the solved problem, or the added feature, that the reader might not be aware of, or that do not come to mind easily when reading the code change. For example, you might want to describe why different ways to solve the issue are not complete, or to link to further information. Please use [e8851c83](https://github.com/maven-nar/nar-maven-plugin/commit/e8851c83) and [b82186847](https://github.com/maven-nar/nar-maven-plugin/commit/b82186847) for inspiration.
 
-# Testing your changes
+## Testing your changes
 
 Once you made those changes, test them. If the changes are in the website part, you would call `mvn site` and then direct your browser to target/site/index.html. If the changes are in the plugin code, just call `mvn`. If you add or modify an integration test (which you should, to ensure that the functionality you add will remain intact in the future), you would call `mvn -Prun-its`.
 
-# Opening a Pull Request
+## Opening a Pull Request
 
 When you're satisfied with the result, just push your branch to your GitHub repository:
 
@@ -91,7 +115,7 @@ git push origin +HEAD
 
 Further reading: http://git-scm.com/book/en/Git-Tools-Rewriting-History (this also includes documentation how to split one commit into two).
 
-# Advanced topic branch rewriting
+## Advanced topic branch rewriting
 
 It is very common that some commit in a topic branch needs to be adjusted. For example, if a comment needed clarification, or if some added code's indentation made the code inconsistent with the rest. In that case, all you need is a little change *on top* of the original commit.
 
