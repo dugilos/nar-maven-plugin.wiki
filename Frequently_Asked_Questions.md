@@ -95,6 +95,7 @@ Several open source projects make use of the NAR plugin:
    working real-world use case which successfully builds on a [Jenkins server
    farm](http://jenkins.imagej.net/job/ImageJ-launcher/) including Windows, OS
    X and Linux nodes.
+4. [Narlibs](https://github.com/CERN/narlibs) is a collection of NAR-packaged open source libraries (rapidjson, ZeroMQ, log4cplus, Google Test etc...) ready to be included as dependencies in your Maven projects.
 
 We would gladly welcome any other working examples of the NAR plugin in use!
 
