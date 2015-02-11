@@ -96,6 +96,7 @@ Several open source projects make use of the NAR plugin:
    farm](http://jenkins.imagej.net/job/ImageJ-launcher/) including Windows, OS
    X and Linux nodes.
 4. [Narlibs](https://github.com/CERN/narlibs) is a collection of NAR-packaged open source libraries (rapidjson, ZeroMQ, log4cplus, Google Test etc...) ready to be included as dependencies in your Maven projects.
+5. [RpiCastServer](https://github.com/taao84/RpiCastServer) (Educational code) A server implementing the DIAL protocol intended to run in a Raspberry Pi to give a similar functionality than a Chromecast device
 
 We would gladly welcome any other working examples of the NAR plugin in use!
 
