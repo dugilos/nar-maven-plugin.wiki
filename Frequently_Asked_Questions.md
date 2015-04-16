@@ -39,8 +39,8 @@ certain criteria, amongst which is the "___-maven-plugin" naming
 scheme.</blockquote>
 The NAR plugin was previously named `maven-nar-plugin` because it was slated
 for adoption as an official Maven plugin, but that never happened. So the
-`artifactId` has been changed to `nar-maven-plugin`. (The `groupId` will need
-to change as well, but that is still pending.)
+`artifactId` has been changed to `nar-maven-plugin`. (The `groupId` also
+changed from `org.apache.maven.plugins` to `com.github.maven-nar`.)
 
 #### Q: Where is the official forum/list?
 
