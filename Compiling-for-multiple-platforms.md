@@ -4,9 +4,9 @@ For example, the [ImageJ][1] project uses maven-nar-plugin to build a [small nat
 
 To accomplish this, the project has a Jenkins CIS on a Linux server, a Windows 7 64-bit VM in VirtualBox with a Jenkins slave, and an OS X desktop Jenkins slave, each of which performs the Maven build for its respective platforms.
 
-It was quite involved to set up; there are detailed instructions in [this ticket of the ImageJ issue tracker][3].
-
-For further details, see also [this answer on StackOverflow][6].
+For further details, see:
+* [This answer on StackOverflow][6]
+* [This ticket of the ImageJ issue tracker][3]
 
 Looking forward, better support for cross-compilation would be a great addition to the NAR plugin; it would make it easier to build native binaries for multiple AOLs on the same platform without resorting to Jenkins slaves. But there are many challenges (e.g., GCC changes behavior often), and it is not yet easy to do. We invite interested developers to join the discussion on the [maven-nar-plugin mailing list][5]!
 
