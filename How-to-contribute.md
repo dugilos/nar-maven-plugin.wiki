@@ -4,9 +4,10 @@ The NAR project is completely driven by user contributions, from people like you
 
 The NAR project uses GitHub's [Issue Tracker](https://guides.github.com/features/issues/) and [Pull Request](https://help.github.com/articles/using-pull-requests/) (PR) features for managing known issues and contributions in a community-driven way. In some cases, frequent contributors may earn direct commit rights to expedite their workflow.
 
-Open issues are classified into two types:
-* [Active issues](https://github.com/maven-nar/nar-maven-plugin/issues?q=is%3Aissue+is%3Aopen+-label%3Adormant) have an assignee and are being actively discussed and/or developed. They typically become PRs or topic branches as soon as possible.
-* [Dormant issues](https://github.com/maven-nar/nar-maven-plugin/issues?q=is%3Aissue+is%3Aopen+label%3Adormant) are known defects, feature requests, etc., but on which there is no active development or discussion.
+Open issues are classified into three types:
+* [New issues](https://github.com/maven-nar/nar-maven-plugin/issues?q=is%3Aissue+is%3Aopen+no%3Amilestone) have not yet been assigned a milestone, and await maintainer review.
+* [Active issues](https://github.com/maven-nar/nar-maven-plugin/issues?q=is%3Aissue+is%3Aopen+milestone%3A:m1) have an assignee and are being actively discussed and/or developed. They typically are PRs, or become PRs as soon as possible.
+* [Dormant issues](https://github.com/maven-nar/nar-maven-plugin/issues?q=is%3Aissue+is%3Aopen+milestone%3A:unscheduled) are known defects, feature requests, etc., but on which there is no active development or discussion. They belong to the "unscheduled" milestone.
 
 The NAR project closes issues only when they reach a final resolution (e.g.: fixed, wontfix or invalid).
 
