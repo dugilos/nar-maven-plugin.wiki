@@ -5,21 +5,21 @@ The NAR project is completely driven by user contributions, from people like you
 The NAR project uses GitHub's [Issue Tracker](https://guides.github.com/features/issues/) and [Pull Request](https://help.github.com/articles/using-pull-requests/) (PR) features for managing known issues and contributions in a community-driven way. In some cases, frequent contributors may earn direct commit rights to expedite their workflow.
 
 Open issues are classified into three types:
-* [New issues](https://github.com/maven-nar/nar-maven-plugin/issues?q=is%3Aissue+is%3Aopen+no%3Amilestone) have not yet been assigned a milestone, and await maintainer review.
-* [Active issues](https://github.com/maven-nar/nar-maven-plugin/issues?q=is%3Aissue+is%3Aopen+-no%3Amilestone+-milestone%3Aunscheduled) have an assignee and are being actively discussed and/or developed. They typically are PRs, or become PRs as soon as possible.
-* [Dormant issues](https://github.com/maven-nar/nar-maven-plugin/issues?q=is%3Aissue+is%3Aopen+milestone%3Aunscheduled) are known defects, feature requests, etc., but on which there is no active development or discussion. They belong to the "unscheduled" milestone.
+* [New issues](https://github.com/maven-nar/nar-maven-plugin/issues?q=is%3Aopen+no%3Amilestone) have not yet been assigned a milestone, and await maintainer review.
+* [Active issues](https://github.com/maven-nar/nar-maven-plugin/issues?q=is%3Aopen+-no%3Amilestone+-milestone%3Aunscheduled) have an assignee and are being actively discussed and/or developed. They typically are PRs, or become PRs as soon as possible.
+* [Dormant issues](https://github.com/maven-nar/nar-maven-plugin/issues?q=is%3Aopen+milestone%3Aunscheduled) are known defects, feature requests, etc., but on which there is no active development or discussion. They belong to the "unscheduled" milestone.
 
 The NAR project closes issues only when they reach a final resolution (e.g.: fixed, wontfix or invalid).
 
 With this approach:
 * __Community members__ can:
     * [Check open issues](https://github.com/maven-nar/nar-maven-plugin/issues) to avoid filing duplicates.
-    * [Look at dormant issues](https://github.com/maven-nar/nar-maven-plugin/issues?q=is%3Aissue+is%3Aopen+milestone%3Aunscheduled) to browse potential contribution points.
+    * [Look at dormant issues](https://github.com/maven-nar/nar-maven-plugin/issues?q=is%3Aopen+milestone%3Aunscheduled) to browse potential contribution points.
 * __Project developers__ can:
     * Track their current work as [active PRs](https://github.com/maven-nar/nar-maven-plugin/pulls?q=is%3Aopen+-milestone%3Aunscheduled).
-    * Track and discuss possible future work as [dormant issues](https://github.com/maven-nar/nar-maven-plugin/issues?q=is%3Aissue+is%3Aopen+milestone%3Aunscheduled).
+    * Track and discuss possible future work as [dormant issues](https://github.com/maven-nar/nar-maven-plugin/issues?q=is%3Aopen+milestone%3Aunscheduled).
 * __Project maintainers__ can:
-    * [Browse issues needing attention](https://github.com/maven-nar/nar-maven-plugin/issues?q=is%3Aissue+is%3Aopen+no%3Amilestone) without clutter from old passive issues.
+    * [Browse issues needing attention](https://github.com/maven-nar/nar-maven-plugin/issues?q=is%3Aopen+no%3Amilestone) without clutter from old passive issues.
 
 # Workflow guide
 
