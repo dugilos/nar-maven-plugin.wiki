@@ -8,7 +8,7 @@ For further details, see:
 * [This answer on StackOverflow][6]
 * [This ticket of the ImageJ issue tracker][3]
 
-Looking forward, better support for cross-compilation would be a great addition to the NAR plugin; it would make it easier to build native binaries for multiple AOLs on the same platform without resorting to Jenkins slaves. But there are many challenges (e.g., GCC changes behavior often), and it is not yet easy to do. We invite interested developers to join the discussion on the [maven-nar-plugin mailing list][5]!
+Looking forward, better support for cross-compilation would be a great addition to the NAR plugin; it would make it easier to build native binaries for multiple AOLs on the same platform without resorting to Jenkins slaves. But there are many challenges (e.g., GCC changes behavior often), and it is not yet easy to do. We invite interested developers to join the discussion on the [maven-nar mailing list][5]!
 
 For past discussion, see this old mailing list thread:
 * https://groups.google.com/d/msg/maven-nar/Pa1zIIsUsVg/iLih8cP4QY8J
