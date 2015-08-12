@@ -22,7 +22,7 @@ code, because anyone else building your code will then also need to build
 
 Call ```mvn -Prun-its -Dinvoker.test=<directory-name>``` where ```<directory-name>``` is something like ```it0003-jni```.
 
-## Debugging integration tests in IDEs such as Eclipse
+## Debugging integration tests in an IDE
 
 There are two good methods. Which one is better depends on the integration test/failures.
 
