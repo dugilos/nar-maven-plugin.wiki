@@ -1,0 +1,17 @@
+Several open source projects make use of the NAR plugin:
+
+1. [DevZendo Cross-Platform FileSystem Access](https://code.google.com/p/devzendo-org-xpfsa/source/browse) uses NAR. The POM is straightforward and may be a good first project to study for learning about NAR.
+
+2. [SLIM-curve](https://github.com/uw-loci/slim-curve) uses NAR with some extra configuration, and may be a good second project to study for seeing a few more parameters in action.
+
+3. [ImageJ](http://imagej.net/) has a [native launcher component](https://github.com/imagej/imagej-launcher) which uses NAR. Search the `pom.xml` for "nar" to find the relevant blocks. It is not a simple "hello world" example (e.g., it uses OS-specific profiles), but it is a working real-world use case which successfully builds on a [Jenkins server farm](http://jenkins.imagej.net/job/ImageJ-launcher/) including Windows, OS X and Linux nodes.
+
+4. [RpiCastServer](https://github.com/taao84/RpiCastServer) (educational code) is a server implementing the DIAL protocol, intended to run in a Raspberry Pi to give similar functionality to a Chromecast device.
+
+In addition, there are some projects which provide NAR-packaged open source libraries, ready to be included as dependencies in your Maven projects:
+
+1. [boost-nar](https://github.com/markjohndoyle/boost-nar) packages the Boost C++ libraries in Maven form as NAR artifacts.
+
+2. [Narlibs](https://github.com/CERN/narlibs) is a collection of NAR-packaged open source libraries, including rapidjson, ZeroMQ, log4cplus, Google Test and LIBNODAVE.
+
+We would gladly welcome any other working examples of the NAR plugin in use!
