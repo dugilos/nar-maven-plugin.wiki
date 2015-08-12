@@ -79,26 +79,7 @@ GitHub](https://github.com/maven-nar/nar-maven-plugin/commits/nar-maven-plugin-3
 #### Q: Where can I find a working example of how to configure the NAR plugin?
 
 **A:**
-Several open source projects make use of the NAR plugin:
-
-1. [DevZendo Cross-Platform FileSystem
-   Access](https://code.google.com/p/devzendo-org-xpfsa/source/browse) uses
-   NAR. The POM is straightforward and may be a good first project to study for
-   learning about NAR.
-2. [SLIM-curve](https://github.com/uw-loci/slim-curve) uses NAR with some extra
-   configuration, and may be a good second project to study for seeing a few
-   more parameters in action.
-3. [ImageJ](http://developer.imagej.net/) has a [native launcher
-   component](https://github.com/imagej/imagej-launcher) which uses NAR. Search
-   the `pom.xml` for "nar" to find the relevant blocks. It is not a simple
-   "hello world" example (e.g., it uses OS-specific profiles), but it is a
-   working real-world use case which successfully builds on a [Jenkins server
-   farm](http://jenkins.imagej.net/job/ImageJ-launcher/) including Windows, OS
-   X and Linux nodes.
-4. [Narlibs](https://github.com/CERN/narlibs) is a collection of NAR-packaged open source libraries (rapidjson, ZeroMQ, log4cplus, Google Test etc...) ready to be included as dependencies in your Maven projects.
-5. [RpiCastServer](https://github.com/taao84/RpiCastServer) (Educational code) A server implementing the DIAL protocol intended to run in a Raspberry Pi to give a similar functionality than a Chromecast device
-
-We would gladly welcome any other working examples of the NAR plugin in use!
+See the [Working examples](https://github.com/maven-nar/nar-maven-plugin/wiki/Working-examples) page!
 
 #### Q: How can I test the latest SNAPSHOTs?
 
