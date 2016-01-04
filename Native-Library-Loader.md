@@ -1,0 +1,3 @@
+The [Native Library Loader](https://github.com/scijava/native-lib-loader) (native-lib-loader) is a library for extracting and loading native libraries from JAR files on the class path.
+
+If you declare native-lib-loader as a dependency in your project's POM, the NAR plugin will automatically generate a `NarSystem` that uses the native-lib-loader extraction mechanism, rather than the default `System.load` (which cannot load native libs from inside JARs/NARs).
