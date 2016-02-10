@@ -12,4 +12,10 @@ In addition, there are some projects which provide NAR-packaged open source libr
 
 2. [Narlibs](https://github.com/CERN/narlibs) is a collection of NAR-packaged open source libraries, including rapidjson, ZeroMQ, log4cplus, Google Test and LIBNODAVE.
 
+Lastly, see the [NAR plugin's own integration tests](https://maven-nar.github.io/examples.html). You can run a specific integration test using:
+```
+mvn -Prun-its -Dinvoker.test=<directory-name>
+```
+where `<directory-name>` is something like `it0003-jni`.
+
 We would gladly welcome any other working examples of the NAR plugin in use!
