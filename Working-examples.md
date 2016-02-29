@@ -1,5 +1,11 @@
 We gladly welcome working examples of the NAR plugin in use!
 
+## Example projects ##
+
+These projects provide small examples of how to use the NAR plugin:
+
+1. [jjYBdx4IL/nar-maven-plugin-jni-example](https://github.com/jjYBdx4IL/example-maven-project-setups/tree/master/nar-maven-plugin-jni-example)
+
 ## Open source projects ##
 
 Several open source projects make use of the NAR plugin:
