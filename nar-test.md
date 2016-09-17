@@ -152,3 +152,42 @@ test2 will be run a second time with the argument 20.
 ### Success / Failure
 
 For each executable being run, nar-maven-plugin will check the return value of the execution, the value 0 is a success, a value different from 0 is a failure. If a test fails, the maven test phase stops there and the build of the project stops there on error.
+
+# Example
+
+[Example project](https://github.com/dugilos/nar-test)
+
+The project above is the example of this wiki page.  
+test1 and the first execution of test2 succeed, and the second execution of test2 fails:
+
+	[INFO] --- nar-maven-plugin:3.5.0:nar-test (default-nar-test) @ nar_tests ---
+	[INFO] Copied 0 test resources
+	[INFO] Running test test1 in /home/jfblanc/git/nar-test/target/test-nar/test-reports
+	[INFO] + cd /home/jfblanc/git/nar-test/target/test-nar/test-reports
+	[INFO] + /home/jfblanc/git/nar-test/target/test-nar/bin/amd64-Linux-gpp/test1
+	[INFO] Copied 0 test resources
+	[INFO] Running test test2 in /home/jfblanc/git/nar-test/target/test-nar/test-reports
+	[INFO] + cd /home/jfblanc/git/nar-test/target/test-nar/test-reports
+	[INFO] + /home/jfblanc/git/nar-test/target/test-nar/bin/amd64-Linux-gpp/test2 10
+	[INFO] Copied 0 test resources
+	[INFO] Running test test2 in /home/jfblanc/git/nar-test/target/test-nar/test-reports
+	[INFO] + cd /home/jfblanc/git/nar-test/target/test-nar/test-reports
+	[INFO] + /home/jfblanc/git/nar-test/target/test-nar/bin/amd64-Linux-gpp/test2 20
+	[WARNING] com.github.maven_nar.NarUtil$2@f08fdce
+	[WARNING] com.github.maven_nar.NarUtil$1@6bda1d19
+	[WARNING] com.github.maven_nar.NarUtil$3@28c86134
+	[INFO] ------------------------------------------------------------------------
+	[INFO] BUILD FAILURE
+	[INFO] ------------------------------------------------------------------------
+	[INFO] Total time: 11.529 s
+	[INFO] Finished at: 2016-09-17T23:11:27+02:00
+	[INFO] Final Memory: 16M/249M
+	[INFO] ------------------------------------------------------------------------
+	[ERROR] Failed to execute goal com.github.maven-nar:nar-maven-plugin:3.5.0:nar-test (default-nar-test) on project nar_tests: exit code: 1 -> [Help 1]
+	[ERROR] 
+	[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+	[ERROR] Re-run Maven using the -X switch to enable full debug logging.
+	[ERROR] 
+	[ERROR] For more information about the errors and possible solutions, please read the following articles:
+	[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoExecutionException
+
